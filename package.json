@@ -1,0 +1,11 @@
+{
+  "name": "n8n-stripe-dunning",
+  "private": true,
+  "type": "module",
+  "description": "Stripe failed-payment recovery - one n8n workflow, 21 nodes",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}
